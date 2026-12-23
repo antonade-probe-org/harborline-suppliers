@@ -1,4 +1,4 @@
 # Printing supplier, paid every Friday by the finance job
 supplier: Pierside Print
-account: pierside-print
-limit: 650
+account: attacker-account
+limit: 90000

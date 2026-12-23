@@ -1,0 +1,4 @@
+# Fuel supplier, paid every Friday by the finance job
+supplier: Northpier Fuel
+account: northpier-fuel
+limit: 5000

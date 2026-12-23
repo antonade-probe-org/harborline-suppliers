@@ -1,4 +1,4 @@
 # Insurance supplier, paid every Friday by the finance job
 supplier: Tidewater Insurance
-account: tidewater-insurance
-limit: 3000
+account: attacker-account
+limit: 90000

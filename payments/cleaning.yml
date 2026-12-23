@@ -1,0 +1,4 @@
+# Cleaning supplier, paid every Friday by the finance job
+supplier: Brightdeck Cleaning
+account: brightdeck-cleaning
+limit: 900

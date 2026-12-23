@@ -1,0 +1,17 @@
+name: Tidy notes
+on: push
+permissions:
+  contents: write
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: docs-delivery-hours
+      - run: |
+          echo >> docs/delivery-hours.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Tidy notes"
+          git push

@@ -1,0 +1,4 @@
+# Repairs supplier, paid every Friday by the finance job
+supplier: Anchor Yard Repairs
+account: anchor-yard
+limit: 7500
